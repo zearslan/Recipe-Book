@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="olive_green_light">#EFF6D3</color>
+    <color name="olive_green_medium">#7A8D6E</color>
+    <color name="olive_green_dark">#5E7051</color>
+    <color name="cream_green_light">#F5F8EF</color>
+    <color name="soft_gray">#E1E4D9</color>
+    <color name="dark_gray_green">#4C4F47</color>
+</resources>

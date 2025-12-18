@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/itemGtLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:layout_marginLeft="10dp"
+    android:background="@color/olive_green_medium"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvGtItemRecipeName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/alike"
+        android:gravity="center_horizontal"
+        android:textSize="20sp"
+        android:text="TextView"
+        android:textColor="@color/cream_green_light"/>
+
+    <TextView
+        android:id="@+id/tvGtItemRecipeTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/alike"
+        android:gravity="center_horizontal"
+        android:text="TextView"
+        android:textColor="@color/cream_green_light" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonUnlike"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/cream_green_light"
+            android:fontFamily="@font/alike"
+            android:textColor="@color/dark_gray_green"
+            android:text="@string/unliked"/>
+
+        <Button
+            android:id="@+id/btnDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/cream_green_light"
+            android:fontFamily="@font/alike"
+            android:textColor="@color/dark_gray_green"
+            android:text="@string/details"
+            android:textSize="36px" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

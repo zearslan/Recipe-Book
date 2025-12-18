@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ZeynepArslan_HW2</string>
+    <string name="title">COOKED!!!</string>
+    <string name="add_recipe">Add Recipe</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="details">Details</string>
+    <string name="yes">Yes</string>
+    <string name="liked">Like</string>
+    <string name="unliked">Unlike</string>
+    <string name="confirm_delete">Are you sure you want to delete this recipe?</string>
+    <string name="invalid_input">Please fill all fields</string>
+    <string name="recipe_id">Recipe id : </string>
+    <string name="recipe_name">Recipe name : </string>
+    <string name="description">Description : </string>
+    <string name="time">Time : </string>
+<string name="recipe_deleted">Recipe deleted successfully.</string>
+
+</resources>
